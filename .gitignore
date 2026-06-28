@@ -1,0 +1,75 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+/log.txt
+log-*.txt
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# ====================================================================
+# Bổ sung cho Java / Maven / Gradle (HỆ THỐNG SPRING BOOT)
+# ====================================================================
+# Thư mục build đầu ra của Maven và Gradle
+target/
+build/
+out/
+.gradle/
+bin/
+
+# Loại bỏ các file đóng gói sản phẩm
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Các file cấu hình rác của IDE (VS Code, IntelliJ, Eclipse)
+.vscode/
+.idea/
+*.iml
+*.iws
+.settings/
+.classpath
+.project
+.factorypath
+
+# Log files của ứng dụng khi chạy local
+*.log
+logs/
+
+# ====================================================================
+# FILE CẤU HÌNH BẢO MẬT (TUYỆT ĐỐI KHÔNG ĐẨY LÊN ĐỂ LỘ KEY)
+# ====================================================================
+.env
+.env.local
+application-local.properties
+application-local.yml
+application-local.yaml
